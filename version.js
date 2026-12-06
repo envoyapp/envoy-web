@@ -1,1 +1,1 @@
-window.ENVOY_VERSION = "0.1.51";
+window.ENVOY_VERSION = "0.1.52";
